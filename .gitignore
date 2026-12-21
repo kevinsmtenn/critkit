@@ -8,3 +8,7 @@ PRD-critkit.md
 PRD*.md
 .vercel
 .env*.local
+
+# Claude worktrees + local settings
+.claude/worktrees/
+.claude/settings.local.json
